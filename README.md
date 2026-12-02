@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💸 Meu Open Finance
+# 💸 Open Finance
 
 **Todas as suas contas e cartões num só painel, rodando 100% no seu computador.**
 
