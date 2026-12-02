@@ -35,7 +35,7 @@ Apps de finanças costumam pedir que você entregue seus dados a um serviço de 
 O modo demo sobe o app com dados fictícios, sem precisar de credenciais da Pluggy.
 
 ```bash
-git clone https://github.com/SEU-USUARIO/meu-open-finance.git
+git clone https://github.com/guxtavo999/meu-open-finance.git
 cd meu-open-finance
 npm install
 npm run demo
@@ -113,7 +113,7 @@ O botão **Sincronizar Agora** busca contas e todas as páginas de transações 
 ### Passo a passo
 
 ```bash
-git clone https://github.com/SEU-USUARIO/meu-open-finance.git
+git clone https://github.com/guxtavo999/meu-open-finance.git
 cd meu-open-finance
 npm install
 ```
