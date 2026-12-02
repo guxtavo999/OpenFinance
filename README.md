@@ -95,7 +95,7 @@ Nem tudo aparece de imediato no Open Finance. Em **+ Lançar Transação** você
 
 <img src="docs/screenshots/duplicatas.png" alt="Revisão de possíveis duplicatas" width="700">
 
-Quando o banco finalmente expõe uma compra que você já lançou à mão, o app avisa. Ele compara **mesma conta, mesmo sinal, valor com diferença de até R$ 0,05 e data com até 5 dias de distância**, e mostra os dois lados lado a lado para você decidir: **manter as duas** ou **remover a manual**. Nada é apagado sem sua confirmação.
+Quando o banco finalmente expõe uma compra que você já lançou à mão, o app avisa. Ele compara **mesma conta, mesmo sinal, valor com diferença de até R$ 0,05 e data com até 5 dias de distância**, e mostra os dois lados lado a lado para você decidir: **manter as duas** ou **remover a manual**. A transação que veio do banco nunca é apagada por essa tela.
 
 ### 7. Sincronização
 
